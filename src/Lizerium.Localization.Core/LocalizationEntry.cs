@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 05 декабря 2026 11:27:47
- * Version: 1.0.232
+ * Last Updated: 06 декабря 2026 09:07:02
+ * Version: 1.0.233
  */
 
 namespace Lizerium.Localization.Core;
