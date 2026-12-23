@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 22 декабря 2026 06:52:01
- * Version: 1.0.248
+ * Last Updated: 23 декабря 2026 06:51:57
+ * Version: 1.0.249
  */
 
 using Lizerium.AI.LocalizationAssistant.Core.Components.Ollama;
